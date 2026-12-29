@@ -60,10 +60,10 @@ CORS(app)
 # ============================================
 # SERVER CONFIGURATION
 # ============================================
-SERVER_NUMBER = int(os.environ.get('SERVER_NUMBER', 4))
+SERVER_NUMBER = int(os.environ.get('SERVER_NUMBER', 1))
 
 SERVERS = {
-    1: {'name': 'Dil', 'api_id': 35790598, 'api_hash': 'fa9f62d821f04b03d76d53175e367736', 'url': 'https://dilbedl.onrender.com'},
+    1: {'name': 'mr/ms_x/y', 'api_id': 30894944, 'api_hash': 'b18dc26321d5cc75e0cf8919ff912f3a', 'url': 'https://dilbedl.onrender.com'},
     2: {'name': 'sofu', 'api_id': 36274756, 'api_hash': 'b70311a2b3547e1ce40e72081dc726dc', 'url': 'https://sofuu.onrender.com'},
     3: {'name': 'bebby', 'api_id': 31590358, 'api_hash': '072edc73e0f4003ddcba1c41d24adb02', 'url': 'https://bebby.onrender.com'},
     4: {'name': 'kaleb', 'api_id': 38904710, 'api_hash': '3e00b37e8559fa1c64549659947b431d', 'url': 'https://kaleb-bwgb.onrender.com'},
